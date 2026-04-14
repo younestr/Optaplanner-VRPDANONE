@@ -1,0 +1,21 @@
+/target
+/build
+/local
+
+# IDEs
+/.idea
+/.vscode
+/nbproject
+/*.ipr
+/*.iws
+/*.iml
+
+# Maven
+*.log
+*.class
+
+# Keep required hidden folders
+!.gitignore
+!.dockerignore
+!.mvn
+!.s2i
